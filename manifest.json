@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "versionCode": 145,
+  "versionName": "1.4.5-ble",
+  "releaseDate": "2026-12-28",
+  "mandatory": false,
+  "changelog": [
+    "نسخه پایه کارخانه همراه با سیستم بروزرسانی خودکار کارکسی"
+  ],
+  "packages": []
+}
