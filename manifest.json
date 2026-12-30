@@ -1,16 +1,35 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 147,
-  "versionName": "1.4.7-ble",
+  "versionCode": 148,
+  "versionName": "1.4.8-ble",
   "releaseDate": "2026-12-30",
   "mandatory": false,
   "changelog": [
-    "صدای بلند پیدا کردن KS4",
-    "ویجت فشرده با آیکون باتری و زمان",
-    "نگه‌داشتن دقیق روی آیکون‌های نوار وضعیت",
+    "رفع صدای زنگ پیدا کردن دستگاه KS4",
+    "اصلاح نگه‌داشتن روی آیکون‌های مرکز کنترل برای رفتن مستقیم به تنظیمات",
+    "ویجت فشرده با آیکون باتری و زمان و نام مدل دقیق گوشی",
     "راهنمای تعاملی با انیمیشن",
     "همگام‌سازی نام هات‌اسپات با بلوتوث"
   ],
-  "packages": []
+  "packages": [
+    {
+      "id": "modem-148",
+      "type": "apk",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.4.8-ble/modem-148.kpkg",
+      "sha256": "fce444eb7260eb83ffbc3321971ce5241d205577118392e01de7ec6de6d0a520",
+      "plainSha256": "0333f7f90a96bd567989679564c3e8d2869ceea80cc2baae2a0ec104adc3138f",
+      "size": 4614544,
+      "packageName": "ir.bazcode.modem"
+    },
+    {
+      "id": "launcher-148",
+      "type": "apk",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.4.8-ble/launcher-148.kpkg",
+      "sha256": "2c1b694b3e8c40e59ecadb0ecc06c6b15140e3121f3c91c54e98ca29487d7678",
+      "plainSha256": "5c1b4622e9f9cc7fec8447801287b6d67912f75868722a2b5185b8e8c5afd6e1",
+      "size": 5590591,
+      "packageName": "com.karexi.launcher"
+    }
+  ]
 }
