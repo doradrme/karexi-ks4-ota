@@ -1,12 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 145,
-  "versionName": "1.4.5-ble",
-  "releaseDate": "2026-12-28",
+  "versionCode": 146,
+  "versionName": "1.4.6-ble",
+  "releaseDate": "2026-12-30",
   "mandatory": false,
   "changelog": [
-    "نسخه پایه کارخانه همراه با سیستم بروزرسانی خودکار کارکسی"
+    "ویجت آیفون در صفحه اصلی و قفل صفحه",
+    "پیدا کردن دوطرفه دستگاه",
+    "راهنمای راه‌اندازی اولیه",
+    "بهبود نوار وضعیت و اعلان‌ها"
   ],
   "packages": []
 }
