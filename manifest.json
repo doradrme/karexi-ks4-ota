@@ -1,31 +1,31 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 149,
-  "versionName": "1.4.9-ble",
+  "versionCode": 150,
+  "versionName": "1.5.0-ble",
   "releaseDate": "2027-01-01",
   "mandatory": false,
   "changelog": [
-    "رفع مصرف شدید باتری در حالت آماده (خاموش کردن خودکار AudioMix/AudioIn پس از پایان تماس)",
-    "توقف استفاده از ترد مسدودشونده برای صدای پیدا کردن دستگاه",
-    "کاهش دفعات بررسی ویجت و لاک‌اسکرین برای مصرف کمتر باتری"
+    "رفع به‌هم‌ریختگی متن فارسی در ویجت و قفل صفحه",
+    "رفع تکرار ساعت و باگ گرافیکی نوار وضعیت",
+    "شامل رفع مصرف باتری در حالت آماده (نسخه 1.4.9)"
   ],
   "packages": [
     {
-      "id": "modem-149",
+      "id": "modem-150",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.4.9-ble/modem-149.kpkg",
-      "sha256": "9d2d274e22086acc35fab2a72c4ebd2bc13ed68081dc86407d56b4714304ea6b",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0-ble/modem-150.kpkg",
+      "sha256": "17e34ec392cd0c6fff0e4dd93bf91f5291a73c455517e211747c2eb641f03c09",
       "plainSha256": "bfde9f34ef0afcc3055e35c6e500e866e7170cb1671eefeb492d9994d22ca43e",
       "size": 4614544,
       "packageName": "ir.bazcode.modem"
     },
     {
-      "id": "launcher-149",
+      "id": "launcher-150",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.4.9-ble/launcher-149.kpkg",
-      "sha256": "1656260512b4498d2d3c00b99b3299816a5ba8d70f899a3caf2665241e67f295",
-      "plainSha256": "e8f66db91c2fb2dec13dda10128faf4c10b0fa39758a47327b5ccca7e03c7831",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0-ble/launcher-150.kpkg",
+      "sha256": "8bdd22286fbdd5bc9be389a7f7f9cedc46f3d28cc1f579491c5dae266986f653",
+      "plainSha256": "2e555928def13cb5fbc86baa320dde4d1ef2018c3ea74c7b8a132b9e026a32dd",
       "size": 5590591,
       "packageName": "com.karexi.launcher"
     }
