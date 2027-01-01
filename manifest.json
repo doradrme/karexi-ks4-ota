@@ -1,31 +1,32 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 152,
-  "versionName": "1.5.0.2-ble",
+  "versionCode": 153,
+  "versionName": "1.5.0.3-ble",
   "releaseDate": "2027-01-01",
   "mandatory": false,
   "changelog": [
-    "سرویس دانلود پس‌زمینه OTA (با قفل صفحه یا خروج متوقف نمی‌شود)",
-    "اعلان سریع و با اولویت بالا برای بروزرسانی جدید",
-    "رفع گیر کردن نصب روی 40 درصد با ارتباط فایل‌محور دیمون OTA"
+    "تایید خودکار جفت‌سازی BLE روی KS4 (پاپ‌آپ فقط در گوشی)",
+    "رفع مشکل مسیر صدای تماس خروجی (DIAL) روی KS4",
+    "حذف خطای دوره‌ای QBluetoothAdapter و بهینه‌سازی مصرف باتری",
+    "شامل اصلاح فیلتر صدا و کاهش نویز/خش‌خش downlink"
   ],
   "packages": [
     {
-      "id": "modem-152",
+      "id": "modem-153",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.2-ble/modem-152.kpkg",
-      "sha256": "adc1525d81b7ece105b1b006e63ea0d6ea6e87bb459801cec04a47257fc59078",
-      "plainSha256": "cbe358bbf2e1696e93b9ce1b3fd149f891692f6d96cfba582d81d402fefedfc4",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.3-ble/modem-153.kpkg",
+      "sha256": "d1cac16a5916cbd2f5204f44e97094d343620724e56bb708a2884aa5197cbf99",
+      "plainSha256": "9c06f2e7cc0f7c672140bcbc0fbbd346cf3235939f461466b133d86db3fc6555",
       "size": 4614544,
       "packageName": "ir.bazcode.modem"
     },
     {
-      "id": "launcher-152",
+      "id": "launcher-153",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.2-ble/launcher-152.kpkg",
-      "sha256": "973da860a5cf95a97a8ddcb186f0500db995b4333314976576b84f0d8a4c912e",
-      "plainSha256": "89b83aad5b8c3c7b67bdf46fa49dc71086ddf0aec909ba338db37cc7ab18ab4f",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.3-ble/launcher-153.kpkg",
+      "sha256": "f55f48f4a1f4aa4eda5585b9a05e70295e1ed63a78e3c5084c3259de000893ec",
+      "plainSha256": "2dc304bedbc2891433d7f851dabcbd5b155c167a2d61b813d67dc37c64816a99",
       "size": 5594687,
       "packageName": "com.karexi.launcher"
     }
