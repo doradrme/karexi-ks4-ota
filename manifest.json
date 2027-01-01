@@ -1,31 +1,30 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionCode": 150,
-  "versionName": "1.5.0-ble",
+  "versionCode": 151,
+  "versionName": "1.5.0.1-ble",
   "releaseDate": "2027-01-01",
   "mandatory": false,
   "changelog": [
-    "رفع به‌هم‌ریختگی متن فارسی در ویجت و قفل صفحه",
-    "رفع تکرار ساعت و باگ گرافیکی نوار وضعیت",
-    "شامل رفع مصرف باتری در حالت آماده (نسخه 1.4.9)"
+    "رفع خش‌خش و نامفهوم بودن صدای مکالمه (حذف نویزگیت مخرب و اصلاح فیلتر)",
+    "نسخه تستی 1.5.0.1"
   ],
   "packages": [
     {
-      "id": "modem-150",
+      "id": "modem-151",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0-ble/modem-150.kpkg",
-      "sha256": "17e34ec392cd0c6fff0e4dd93bf91f5291a73c455517e211747c2eb641f03c09",
-      "plainSha256": "bfde9f34ef0afcc3055e35c6e500e866e7170cb1671eefeb492d9994d22ca43e",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.1-ble/modem-151.kpkg",
+      "sha256": "f15b065783587b9a204a6c0894e84b6c85200be4956e919e4d23dafe304c3f31",
+      "plainSha256": "cbe358bbf2e1696e93b9ce1b3fd149f891692f6d96cfba582d81d402fefedfc4",
       "size": 4614544,
       "packageName": "ir.bazcode.modem"
     },
     {
-      "id": "launcher-150",
+      "id": "launcher-151",
       "type": "apk",
-      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0-ble/launcher-150.kpkg",
-      "sha256": "8bdd22286fbdd5bc9be389a7f7f9cedc46f3d28cc1f579491c5dae266986f653",
-      "plainSha256": "2e555928def13cb5fbc86baa320dde4d1ef2018c3ea74c7b8a132b9e026a32dd",
+      "url": "https://github.com/doradrme/karexi-ks4-ota/releases/download/v1.5.0.1-ble/launcher-151.kpkg",
+      "sha256": "803891155899eb67eb4a82ca4c06c97fc5486a5f69dcad787eb48e3213453cee",
+      "plainSha256": "34b503c8b532b97813a5885f144cc5043500910d2c2ad780a5e6e4291223ccb9",
       "size": 5590591,
       "packageName": "com.karexi.launcher"
     }
